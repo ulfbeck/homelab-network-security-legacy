@@ -1,5 +1,14 @@
 # Homelab – Network Segmentation, Firewall and IDS
 
+## Legacy Project
+
+This repository documents an earlier version of my homelab
+environment. The infrastructure has since been rebuilt,
+and this repository is preserved for historical reference
+and to demonstrate my technical development.
+
+The current environment is documented in a separate repository.
+
 ![Network Topology – VLAN Segmentation](screenshots/17-network-topology-vlan-segmentation-dark.png)
 
 ## Overview
